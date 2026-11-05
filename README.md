@@ -31,6 +31,7 @@
 
 ### 📌 Projetos em destaque
 
+- 📚 **[Biblioteca Theka](https://github.com/ramonfbmiranda/biblioteca-theka)** — Projeto de biblioteca virtual com mockup pré-estabelecido, para desafio de entrada em uma empresa júnior, utilizando React, com implementação de Back-End integrado à API do Django Rest, integrado à um banco de dados.
 - 📚 **[Biblioteca Lumora](https://github.com/ramonfbmiranda/biblioteca-lumora)** — Projeto de biblioteca virtual com inovações criativas, utilizando React, com previsão de implementação de Back-End.
 - 🩺 **[Psicóloga Sylvana Botelho](https://github.com/ramonfbmiranda/Psicologa-Sylvana-Botelho)** — Landing page profissional para apresentação de perfil de cliente.
 - 🛒 **[Loja Virtual](https://github.com/ramonfbmiranda/LojaVirtual)** — Loja Virtual com guia pra solução de problemas com produtos.
