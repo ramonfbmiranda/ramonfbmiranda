@@ -1,7 +1,7 @@
 <h1 align="center"> Ramon Miranda👋</h1>
 
 <p align="center">
-  Estudante de Ciência e Tecnologia (UFRN) | Fullstack em formação | Estagiário em Desenvolvimento Web.
+  Estudante de Ciência e Tecnologia (UFRN) | Desenvolvedor de Software da PragmaSoft
 </p>
 
 ---
@@ -9,7 +9,7 @@
 ### 🚀 Sobre mim
 
 - 🎓 2º período de **Ciência e Tecnologia** na UFRN
-- 🧑🏻‍💻 Estagiário como Desenvolvedor na empresa Pragma Soft (Desenvolvimento Web)
+- 🧑🏻‍💻 Desenvolvedor Pleno na empresa Pragma Soft (Software sob demanda)
 - 💻 Estudando desenvolvimento **fullstack** pela formação da Rocketseat
 - 🔧 Experiência com **suporte técnico (HelpDesk)** na Teleperformance
 - 🌱 Aprendendo atualmente: **React, PostgreSQL e Docker**
@@ -31,7 +31,8 @@
 
 ### 📌 Projetos em destaque
 
-- 📚 **[Biblioteca Theka](https://github.com/ramonfbmiranda/biblioteca-theka)** — Projeto de biblioteca virtual com mockup pré-estabelecido, para desafio de entrada em uma empresa júnior, utilizando React, com implementação de Back-End integrado à API do Django Rest, integrado à um banco de dados.
+- 📊 **[LeadRank](https://github.com/ramonfbmiranda/gestao-leads)** — Projeto de CRM para prospectar e medir o potencial de cada Lead.
+- 📚 **[Biblioteca Theka](https://github.com/ramonfbmiranda/biblioteca-theka)** — Projeto de biblioteca virtual com mockup pré-estabelecido, para desafio de entrada em uma empresa júnior, utilizando React, com implementação de Back-End, com consumo de API ao Django Rest, contendo integração com banco de dados.
 - 📚 **[Biblioteca Lumora](https://github.com/ramonfbmiranda/biblioteca-lumora)** — Projeto de biblioteca virtual com inovações criativas, utilizando React, com previsão de implementação de Back-End.
 - 🩺 **[Psicóloga Sylvana Botelho](https://github.com/ramonfbmiranda/Psicologa-Sylvana-Botelho)** — Landing page profissional para apresentação de perfil de cliente.
 - 🛒 **[Loja Virtual](https://github.com/ramonfbmiranda/LojaVirtual)** — Loja Virtual com guia pra solução de problemas com produtos.
