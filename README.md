@@ -36,8 +36,6 @@ Estudante de Ciência e Tecnologia na UFRN e desenvolvedor fullstack. Construo s
 - 📚 **[Biblioteca Lumora](https://github.com/ramonfbmiranda/biblioteca-lumora)** — Projeto de biblioteca virtual com inovações criativas, utilizando React, com previsão de implementação de Back-End.
 - 🩺 **[Psicóloga Sylvana Botelho](https://github.com/ramonfbmiranda/Psicologa-Sylvana-Botelho)** — Landing page profissional para apresentação de perfil de cliente.
 - 🛒 **[Loja Virtual](https://github.com/ramonfbmiranda/LojaVirtual)** — Loja Virtual com guia pra solução de problemas com produtos.
-- 📝 **[Jogo de formar frase](https://github.com/ramonfbmiranda/complete-the-phrase-game)** — Jogo simples usando Java básico em que o jogador forma uma frase utilizando métodos de input, output, loops e funções.
-- 🎨 **[Cyclops Fanpage Frontend](https://github.com/ramonfbmiranda/cyclops-fanpage-frontend)** — Fanpage para prática de front-end usando HTML, CSS e JS.
 
 ---
 
