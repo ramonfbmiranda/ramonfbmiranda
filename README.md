@@ -1,31 +1,31 @@
-<h1 align="center"> Ramon Miranda👋</h1>
+# Ramon Miranda
 
-<p align="center">
-  Estudante de Ciência e Tecnologia (UFRN) | Desenvolvedor de Software da PragmaSoft
-</p>
+**Desenvolvedor Fullstack | Dados & IA** · Natal (RN)
 
----
+Estudante de Ciência e Tecnologia na UFRN e desenvolvedor fullstack. Construo sites, sistemas, painéis, chatbots e APIs de ponta a ponta — e estou crescendo na direção de **dados e IA aplicada a produtos web**.
 
-### 🚀 Sobre mim
+### 💼 Agora
 
-- 🎓 2º período de **Ciência e Tecnologia** na UFRN
-- 🧑🏻‍💻 Desenvolvedor Pleno na empresa Pragma Soft (Software sob demanda)
-- 💻 Estudando desenvolvimento **fullstack** pela formação da Rocketseat
-- 🔧 Experiência com **suporte técnico (HelpDesk)** na Teleperformance
-- 🌱 Aprendendo atualmente: **React, PostgreSQL e Docker**
-- 🗣️ Inglês avançado
+- **PragmaSoft** — desenvolvimento fullstack de sistemas sob demanda (sites, sistemas, painéis e APIs)
+- **EJECT** — desenvolvedor e líder de operação e soluções digitais no squad de propostas comerciais
+- **Omega Tech** — minha iniciativa de desenvolvimento de produtos digitais 
+- **Rocketseat** — formação Fullstack
 
 ---
 
 ### 🛠️ Tecnologias
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django REST](https://img.shields.io/badge/Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 ---
 
