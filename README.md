@@ -31,7 +31,8 @@ Estudante de Ciência e Tecnologia na UFRN e desenvolvedor fullstack. Construo s
 
 ### 📌 Projetos em destaque
 
-- 📊 **[LeadRank](https://github.com/ramonfbmiranda/gestao-leads)** — Projeto de CRM para prospectar e medir o potencial de cada Lead.
+- 🌐 **[Portfólio](https://ramonmiranda.com.br)** — Meu site pessoal, em português e inglês, com projetos, currículo e contato. Feito com TypeScript, React e Vite. [Ver código](https://github.com/ramonfbmiranda/portfolio)
+- 📊 **[LeadRank](https://omegadevelopment.com.br/projetos/leadrank)** — Projeto de CRM para prospectar e medir o potencial de cada Lead.
 - 📚 **[Biblioteca Theka](https://github.com/ramonfbmiranda/biblioteca-theka)** — Projeto de biblioteca virtual com mockup pré-estabelecido, para desafio de entrada em uma empresa júnior, utilizando React, com implementação de Back-End, com consumo de API ao Django Rest, contendo integração com banco de dados.
 - 📚 **[Biblioteca Lumora](https://github.com/ramonfbmiranda/biblioteca-lumora)** — Projeto de biblioteca virtual com inovações criativas, utilizando React, com previsão de implementação de Back-End.
 - 🩺 **[Psicóloga Sylvana Botelho](https://github.com/ramonfbmiranda/Psicologa-Sylvana-Botelho)** — Landing page profissional para apresentação de perfil de cliente.
